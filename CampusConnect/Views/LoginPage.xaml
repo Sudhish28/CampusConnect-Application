@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusConnect.Views.LoginPage"
+             Title="Login"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Padding="40" Spacing="16" VerticalOptions="Center">
+
+        <Label Text="📚"
+               FontSize="60"
+               HorizontalOptions="Center"/>
+
+        <Label Text="CampusConnect"
+               FontSize="34"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+        <Label Text="Your Smart Student Planner"
+               FontSize="14"
+               TextColor="Gray"
+               HorizontalOptions="Center"
+               Margin="0,0,0,20"/>
+
+        <Label Text="Email" FontSize="14" TextColor="Gray"/>
+        <Entry x:Name="EmailEntry"
+               Placeholder="Enter your email"
+               Keyboard="Email"/>
+
+        <Label Text="Password" FontSize="14" TextColor="Gray"/>
+        <Entry x:Name="PasswordEntry"
+               Placeholder="Enter your password"
+               IsPassword="True"/>
+
+        <Button Text="Login"
+                Clicked="OnLoginClicked"
+                Margin="0,16,0,0"
+                HeightRequest="50"/>
+
+        <Button Text="Register"
+                Clicked="OnRegisterClicked"
+                BackgroundColor="Transparent"
+                TextColor="{AppThemeBinding Light=Black, Dark=White}"/>
+
+    </VerticalStackLayout>
+</ContentPage>

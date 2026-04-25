@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusConnect.Views.SettingsPage"
+             Title="Settings">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="14">
+
+            <Label Text="⚙️ Settings"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   Margin="0,10,0,10"/>
+
+            <!-- Dark Mode Toggle -->
+            <Frame CornerRadius="12" Padding="16">
+                <Grid ColumnDefinitions="*,Auto">
+                    <VerticalStackLayout Grid.Column="0">
+                        <Label Text="Dark Mode" FontSize="16" FontAttributes="Bold"/>
+                        <Label Text="Switch between light and dark theme"
+                               FontSize="12" TextColor="Gray"/>
+                    </VerticalStackLayout>
+                    <Switch Grid.Column="1"
+                            x:Name="DarkModeSwitch"
+                            Toggled="OnDarkModeToggled"
+                            VerticalOptions="Center"/>
+                </Grid>
+            </Frame>
+
+            <!-- Notifications Toggle -->
+            <Frame CornerRadius="12" Padding="16">
+                <Grid ColumnDefinitions="*,Auto">
+                    <VerticalStackLayout Grid.Column="0">
+                        <Label Text="Push Notifications" FontSize="16" FontAttributes="Bold"/>
+                        <Label Text="Get reminders 1 day before tasks are due"
+                               FontSize="12" TextColor="Gray"/>
+                    </VerticalStackLayout>
+                    <Switch Grid.Column="1"
+                            x:Name="NotificationsSwitch"
+                            Toggled="OnNotificationsToggled"
+                            VerticalOptions="Center"/>
+                </Grid>
+            </Frame>
+
+            <!-- Account Info -->
+            <Frame CornerRadius="12" Padding="16">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Account" FontSize="16" FontAttributes="Bold"/>
+                    <Label x:Name="UserNameLabel" FontSize="13" TextColor="Gray"/>
+                    <Label x:Name="UserEmailLabel" FontSize="13" TextColor="Gray"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- App Info -->
+            <Frame CornerRadius="12" Padding="16">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="About CampusConnect" FontSize="16" FontAttributes="Bold"/>
+                    <Label Text="Version 1.0" FontSize="13" TextColor="Gray"/>
+                    <Label Text="Smart Student Planner &amp; Resource Hub"
+                           FontSize="13" TextColor="Gray"/>
+                    <Label Text="Built with .NET MAUI" FontSize="13" TextColor="Gray"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Clear All Data -->
+            <Button Text="🗑️ Clear All Data"
+                    Clicked="OnClearDataClicked"
+                    BackgroundColor="Red"
+                    TextColor="White"
+                    Margin="0,20,0,0"
+                    HeightRequest="52"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="CampusConnect.Views.RegisterPage"
+             Title="Register"
+             NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="40" Spacing="16" VerticalOptions="Center">
+
+            <Label Text="📚"
+                   FontSize="60"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Create Account"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Join CampusConnect today"
+                   FontSize="14"
+                   TextColor="Gray"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,20"/>
+
+            <Label Text="Full Name" FontSize="14" TextColor="Gray"/>
+            <Entry x:Name="NameEntry" Placeholder="Enter your full name"/>
+
+            <Label Text="Email" FontSize="14" TextColor="Gray"/>
+            <Entry x:Name="EmailEntry" Placeholder="Enter your email" Keyboard="Email"/>
+
+            <Label Text="Password" FontSize="14" TextColor="Gray"/>
+            <Entry x:Name="PasswordEntry" Placeholder="Create a password" IsPassword="True"/>
+
+            <Label Text="Confirm Password" FontSize="14" TextColor="Gray"/>
+            <Entry x:Name="ConfirmPasswordEntry" Placeholder="Confirm your password" IsPassword="True"/>
+
+            <Button Text="Create Account"
+                    Clicked="OnRegisterClicked"
+                    Margin="0,16,0,0"
+                    HeightRequest="50"/>
+
+            <Button Text="Already have an account? Login"
+                    Clicked="OnLoginClicked"
+                    BackgroundColor="Transparent"
+                    TextColor="{AppThemeBinding Light=Black, Dark=White}"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
